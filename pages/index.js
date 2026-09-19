@@ -3,9 +3,9 @@ import CoinGeckoDataTable from "./coingeckodatatable"
 import AdUnit from "../components/AdUnit"
 
 const NAV_LINKS = [
-  { href: "https://www.youtube.com/channel/UCLZnGghxjldvhQSnno47Olw", label: "Tutorials" },
-  { href: "https://github.com/lalumastan", label: "Github" },
-  { href: "https://www.linkedin.com/in/mohammed-islam-57264235", label: "Linkedin" },
+  { href: "https://www.youtube.com/@nishaaj1slam", label: "Nishaaj's Channel" },
+  { href: "https://github.com/nishaajislam", label: "Github" },
+  { href: "https://www.linkedin.com/in/nishaaj-islam/", label: "Linkedin" },
   { href: "mailto:lalumastan@gmail.com", label: "Contact" },
   { href: "/about", label: "About" },
   { href: "/privacy", label: "Privacy" },
@@ -20,9 +20,9 @@ export default function Home() {
         <nav className="topbar" role="navigation" aria-label="Primary">
           <div className="container topbar-inner">
             <a className="brand" href="#">
-              <img src="/favicon.ico" alt="ICS Discover logo" />
+              <img src="/favicon.ico" alt="Nishaaj's logo" />
               <span className="brand-mark-dot" aria-hidden="true" />
-              iCS Discover
+              Nishaaj
             </a>
             <button
               className="nav-toggle"
@@ -58,7 +58,7 @@ export default function Home() {
 
       <footer className="site-footer">
         <div className="container footer-inner">
-          <span>&copy; 2026 by ICS Discover</span>
+          <span>&copy; 2026 by Nishaaj Islam</span>
           <a href="/privacy">Privacy Policy</a>
         </div>
       </footer>

@@ -5,19 +5,19 @@ export default function About() {
   return (
     <div className="page-shell">
       <Head>
-        <title>About | iCS Discover</title>
+        <title>About | Nishaaj</title>
         <meta
           name="description"
-          content="About iCS Discover's Crypto Market Watch, a live cryptocurrency price and market-data dashboard built on the CoinGecko API."
+          content="About Nishaaj's Crypto Market Watch, a live cryptocurrency price and market-data dashboard built on the CoinGecko API."
         />
       </Head>
 
       <div className="container doc-page">
         <Link className="back-link" href="/">&larr; Back to the dashboard</Link>
-        <h1>About iCS Discover</h1>
+        <h1>About Nishaaj</h1>
 
         <p>
-          iCS Discover&apos;s Crypto Market Watch is a live cryptocurrency
+          Nishaaj&apos;s Crypto Market Watch is a live cryptocurrency
           market dashboard. It pulls current pricing, market capitalization,
           and trading volume for a broad range of coins directly from the
           public CoinGecko API and presents it as a sortable, filterable
@@ -38,7 +38,7 @@ export default function About() {
           <a href="https://www.coingecko.com" target="_new" rel="noopener noreferrer">
             CoinGecko
           </a>
-          . iCS Discover is an independent project and is not affiliated
+          . Nishaaj's application is an independent project and is not affiliated
           with or endorsed by CoinGecko.
         </p>
 

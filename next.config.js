@@ -1,6 +1,6 @@
 const nextConfig = {
   env: {
-    title: "iCS Discover's Crypto Market Watch using CoinGecko API",
+    title: "Nishaaj's Crypto Market Watch using CoinGecko API",
   },
   allowedDevOrigins: ['192.168.1.172']
 };

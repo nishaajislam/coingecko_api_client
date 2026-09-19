@@ -5,10 +5,10 @@ export default function Privacy() {
   return (
     <div className="page-shell">
       <Head>
-        <title>Privacy Policy | iCS Discover</title>
+        <title>Privacy Policy | Nishaaj</title>
         <meta
           name="description"
-          content="Privacy policy for iCS Discover's Crypto Market Watch, including how third-party advertising cookies are used."
+          content="Privacy policy for Nishaaj's Crypto Market Watch, including how third-party advertising cookies are used."
         />
       </Head>
 
@@ -20,7 +20,7 @@ export default function Privacy() {
         <h2>Overview</h2>
         <p>
           This page explains what data this site collects and how it is
-          used. iCS Discover&apos;s Crypto Market Watch does not require an
+          used. Nishaaj&apos;s Crypto Market Watch does not require an
           account, does not collect payment information, and does not sell
           personal data.
         </p>
